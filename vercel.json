@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd souvernirs/app && npm install",
+  "buildCommand": "cd souvernirs/app && npm run build",
+  "outputDirectory": "souvernirs/app/dist"
+}
